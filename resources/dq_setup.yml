@@ -1,0 +1,11 @@
+resources:
+  jobs:
+    dq_setup:
+      name: dq-setup-catalog-schemas-tables
+      tasks:
+        - task_key: setup
+          notebook_task:
+            notebook_path: ../src/setup/01_setup.py
+            base_parameters:
+              catalog: ${var.catalog}
+              entity: ${var.entity}
