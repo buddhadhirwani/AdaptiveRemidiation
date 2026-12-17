@@ -12,7 +12,7 @@
 # COMMAND ----------
 
 from pyspark.sql import functions as F
-dbutils.widgets.text("catalog", "dq_platform")
+dbutils.widgets.text("catalog", "workspace")
 dbutils.widgets.text("review_id", "")
 dbutils.widgets.dropdown("decision", "APPROVE", ["APPROVE", "CORRECT", "REJECT"])
 dbutils.widgets.text("corrected_value", "")

@@ -16,7 +16,7 @@ variables:
     default: "false"
   notify_email:
     description: Gets Databricks job-failure emails
-    default: priya1110kadam@gmail.com
+    default: buddhadhirwani01234@gmail.com
 
 include:
   - resources/*.yml
@@ -26,4 +26,4 @@ targets:
     default: true
     # No "mode: development" on purpose: development mode pauses all triggers.
     workspace:
-      host: https://dbc-ebe4e4c8-827b.cloud.databricks.com
+      host: https://dbc-75baf0e2-d19b.cloud.databricks.com/

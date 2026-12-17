@@ -16,7 +16,7 @@ HERE = os.getcwd()
 sys.path.insert(0, os.path.abspath(os.path.join(HERE, "..")))
 from remediation_core import load_configs, SPARK_TYPES
 
-dbutils.widgets.text("catalog", "dq_platform")
+dbutils.widgets.text("catalog", "workspace")
 dbutils.widgets.text("entity", "mifrs_tran")
 catalog, entity = dbutils.widgets.get("catalog"), dbutils.widgets.get("entity")
 cfg = load_configs(os.path.abspath(os.path.join(HERE, "..", "..", "configs")))

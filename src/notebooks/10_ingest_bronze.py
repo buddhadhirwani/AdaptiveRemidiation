@@ -9,7 +9,7 @@
 import uuid
 from pyspark.sql import functions as F
 
-dbutils.widgets.text("catalog", "dq_platform")
+dbutils.widgets.text("catalog", "workspace")
 dbutils.widgets.text("entity", "mifrs_tran")
 dbutils.widgets.text("csv_delimiter", ";")
 catalog, entity = dbutils.widgets.get("catalog"), dbutils.widgets.get("entity")

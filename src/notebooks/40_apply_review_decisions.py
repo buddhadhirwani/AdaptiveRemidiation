@@ -16,7 +16,7 @@ from pyspark.sql import functions as F
 from pyspark.sql.window import Window
 from remediation_core import load_configs, AuditLog, SPARK_TYPES
 
-dbutils.widgets.text("catalog", "dq_platform")
+dbutils.widgets.text("catalog", "workspace")
 dbutils.widgets.text("entity", "mifrs_tran")
 catalog, entity = dbutils.widgets.get("catalog"), dbutils.widgets.get("entity")
 T = lambda schema, name: f"`{catalog}`.`{schema}`.`{name}`"

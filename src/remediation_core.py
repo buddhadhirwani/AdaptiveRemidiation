@@ -362,7 +362,7 @@ def run_remediation(spark, df, cfg, run_id, entity="customer", hold_review_rows=
                                 column=col, confidence=NO_REPAIR_CONFIDENCE,
                                 details=f"{col} outside [{lo}, {hi}]", **q)
 
-    # 7. Isolation Forest outliers (only when there is enough data)
+    # 7. Isolation Forest outliers
     for col in anomaly_columns:
         if col not in df.columns:
             continue
